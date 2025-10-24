@@ -57,7 +57,29 @@ Desventajas:
 
 **[ESPACIO PARA TU RESPUESTA 3]**
 
----
+3.1. La filosofía Utility-First de Tailwind CSS es un enfoque muy diferente al de Bootstraps, que se centra en la aplicación directa de estilos mediante pequeñas clases que hacen solo una cosa. Tailwind 
+css no proporciona componentes prediseñados.
+
+3.2. 
+1. bg-red-600 : Aplica - 'background-color: #dc2626;´
+2. m-4 : Aplica - ´margin: 1rem;´
+3. items-start : Aplica - ´align-items: flex-start;´
+4. gap-2 : Aplica - ´gap:0.5rem;´
+5. flex : Aplica - ´display: flex;´
+6. justify-end : Aplica - ´justify-content: flex-end;´
+7. text-xl : Aplica - ´font-size: 1.25rem; y line-height: 1.75rem;´
+8. italic : Aplica - ´font-style: italic;´
+9. text-blue-500 : Aplica - ´color: #3b82f6;´
+10. font-bold : Aplica - ´font-weight: 700;´
+
+3.3.
+Ventajas:
+1. Personalización y diseños únicos: Taildwin no impone estilos predefinidos, tenemos control para crear diseños.
+2. Fácil mantenimiento: Los estilos estpan localizados, si se modifica un estilo solo se afecta ese elemento y no el resto del sitio.
+
+Desventajas:
+1. HTML largo: Terminan con largas listas de clases, lo cual lo hace menos legible.
+2. Amplia curva de aprendizaje: Se debe memorizar o consultar constantemente la gran variedad de clases de utilidad y valores predefinidos.
 
 ### Pregunta 4: BEM - Organizando CSS Puro
 
