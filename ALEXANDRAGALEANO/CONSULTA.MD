@@ -89,7 +89,30 @@ Desventajas:
 
 **[ESPACIO PARA TU RESPUESTA 4]**
 
----
+4.1. Es el sistema que me ayuda a ponerle nombres a las clases CSS.
+Bloque: Es el componente principal o la cosa que estamos construyendo, funciona por si sola.
+Elemento: Es una parte que solo tiene sentido dentro de su bloque padre, está pegada al bloque.
+Modificador: es una etiqueta extra que se aplica al bloque para cambiar la apariencia, es como un accesorio para cambiar el estado.
+
+4.2. El problema clave que viene a solucionar es el alcance global de los selectores CSS, que lleva a la fragilidad del codigo y la dificultad para escalar proyectos grandes.
+Para prevenir colisiones de estilos podemos evitar los nombres genericos y para hacer el codigo mas mantenible podemos aplicar la reutilización del bloque.
+
+4.3. 
+<div class="product-card">
+    
+    <img src="imagen-producto.jpg" alt="Zapatos Deportivos" class="product-card__image">
+    
+    <div class="product-card__content">
+        <h3 class="product-card__title">Zapatillas Clásicas Runner</h3>
+        
+        <p class="product-card__price">$99.99</p>
+
+        <button class="product-card_button product-card_button--primary">
+            Añadir al Carrito
+        </button>
+    </div>
+    
+</div>
 
 ### Pregunta 5: Frameworks y CSS Puro - Conflictos y Convivencia
 
