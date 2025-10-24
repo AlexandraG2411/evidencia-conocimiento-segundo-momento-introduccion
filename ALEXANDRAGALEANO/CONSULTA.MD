@@ -151,4 +151,23 @@ Reseteo y base de estilos: Amnos aplican estilos para normalizar la apariencia e
 
 **[ESPACIO PARA TU RESPUESTA 6]**
 
----
+6.1.
+1. Bootstrap: Ofrece piezas de diseño listas para usar.
+ * Curva de Aprendizaje: Es la más fácil para empezar, porque solo tienes que aplicar clases como btn o card.
+ * Velocidad: Muy rápida, ya que copias y pegas componentes funcionales.
+ * Personalización: Limitada. Si quieres un diseño único que no parezca "Bootstrap", tendrás que escribir mucho CSS para sobrescribir sus estilos.
+ * Limpieza del HTML: Se usan pocas clases por elemento.
+2. Tailwind CSS: Da muchas clases de utilidad para construir componentes propios directamente en el HTML.
+ * Curva de Aprendizaje: Media-Alta. Requiere memorizar muchas clases pequeñas (p-4, bg-blue-600, flex).
+ * Velocidad de Prototipado: Rápida una vez que conoces las utilidades, porque casi nunca sales del archivo HTML.
+ * Personalización: Máxima. Tienes control absoluto sobre cada detalle, garantizando un diseño único.
+ * Limpieza del HTML: El HTML se vuelve muy denso con muchas clases apiladas.
+3. BEM: No es un framework, sino una metodología de nomenclatura para organizar el CSS.
+ * Curva de Aprendizaje: Media. Requiere entender el sistema de nombres (bloque__elemento--modificador) además de saber escribir CSS puro.
+ * Velocidad de Prototipado: Lenta. Primero debes escribir todo el CSS (la estructura) antes de maquetar.
+ * Personalización: Máxima. Diseñas absolutamente todo.
+ * Limpieza del HTML: Las clases son largas pero muy descriptivas de la estructura del componente.
+6.2. 
+Bootstraps: Para proyectos donde la velocidad de desarrollo y funcionalidad estandar son las máximas prioridades. Proyectos internos, prototipos rápidos o sitios web sencillos. La fortaleza es que ofrece componentes interactivos, con estilos predefinidos. La debilidad es que no es un diseño único.
+Tailwind: Para proyectos qie requieren un diseño personalizado. Sitios web de marca, aplicaciones complejas. La fortaleza es el control y la posibilidad de crear sin escribir CSS, implementar diseños unicos sin especificidad. La debilidad es que produce un html grande y poco legible.
+BEM: Para proyectos muy grandes, que durarán mucho tiempo o en el que van a trabajaer varios desarrolladores. La fortaleza es que pone en orden el CSS. La debilidad es que lleva tiempo clasificar este orden.
