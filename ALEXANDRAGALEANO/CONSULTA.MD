@@ -122,7 +122,27 @@ Para prevenir colisiones de estilos podemos evitar los nombres genericos y para 
 
 **[ESPACIO PARA TU RESPUESTA 5]**
 
----
+5.1. Si es posible, sólo está en la especificidad de CSS y el orden de carga en del HTML.
+Implicaciones:
+1. Con Frameworks de componentes (Ej. Bootstrap) : El css puro se utiliza para sobreescribir los estilos de componentes o añadir una funcionalidad que no exxiste.
+2. Con Frameworks de utilidades (Ej. Taildwind CSS) : El css puro se utiliza para  rellenar vacíos o crear nuevos componentes combinando utilidades.
+Orden de carga:
+1. Cargar el Framework
+2. Cargar el CSS personalizado
+
+5.2. La especificidad de CSS es el mecanismo que usan los navegadores para decidir que reglas de estilo se deben aplicar a un elemento.
+Conflictos:
+Selectores compuestos: Los frameworks a menudo utilizan selectores compuestos para asegurar que los estilos apliquen de forma robusta, esta combinación de selectores le da una puntación de especificidad más alta al estilo del framework.
+Dificultad de sobreescritura: Cuando se va a cambiar el color de el botón con el simple selector, el navegador ve qie la puntación del selector del framework es mayor. Si la regla de estilo no es igual o más especifica, el estilo será ignorado.
+La regla más especifica es: #mi-boton-especial
+
+5.3. Si es posible pero no recomendable ya que causará serios problemas y conflictos.
+1. Problemas de rendimiento y tamaño: 
+Doble carga de base: Estamos obligando al usuario a descargar dos frameworks CSS muy grandes y complejos.
+Sobrecarga de utilidades: Tailwind, en su versión de producción, elimina las utilidades no usadas. Sin embargo al tener Bootstrap cargado, se duplican muchas reglas.
+2 Conflictos:
+Colisión de nombres de clases: Los dos frameworks tienen clases de utilidad con nombres iguales.
+Reseteo y base de estilos: Amnos aplican estilos para normalizar la apariencia en todos los navegadores, si ambos se cargan, las reglas del archivo que se cargue de ultimo van a sobreescribir las del primero.
 
 ### Pregunta 6: Comparación y Veredicto Final
 
