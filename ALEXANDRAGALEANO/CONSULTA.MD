@@ -26,7 +26,28 @@ Ejemplo: Un libro de recetas para preparar algún alimento, ya que en lugar de i
 
 **[ESPACIO PARA TU RESPUESTA 2]**
 
----
+2.1.La filosofía principal de Bootstrap se basa en el enfoque componente-basado (component-based) y Mobile-First para simplificar y acelerar la creación de interfaces web. su objetivo es proporcionar un kit de construcción estandarizado y funcional para que los desarrolladores puedan realizar sitios web completos de manera mas rápida, sin preocuparse por el diseño o la compatibilidad.
+
+2.2.
+1. .row - Crea una fila horizontal dentro del contenedor.
+2. .card - Es la clase base para crear una tarjeta, un contenedor para agrupar contenido relacionado (imagenes, títulos, textos)
+3. .btn-primary - Aplica el color principal del tema al botón, indicando la acción mas importante.
+4. m-3 - Aplica un margen a todos los lados del elemento.
+5. .col-12 - Fuerza a que un elemento ocupe la totalidad del ancho en todos los tamaños de la pantalla.
+6. text-center - Alinea el texto al centro de su elemento contenedor.
+7. border - Aplica un borde solido y delgado a todos los lados del elemento.
+8. .rounded - Agrega un pequeño radio de borde al elemento.
+9. text-white - Establece el color del texto del elemento a blanco.
+10. .col-md-4 - Define una columna que ocupa 4 de 12 partes del ancho disponible en pantallas.
+
+2.3.
+Ventajas: 
+1. Desarrollo rápido: Ya que no hay que escribir CSS desde cero, tenemos estructuras prediseñadas, lo cual nos acelera la fase de construcción.
+2. Compatibilidad entre navegadores: Resuelve la mayoría de problemas de los diferentes navegadores.
+
+Desventajas:
+1. Diseño genérico: Ya que tantos sitios lo usan, los proyectos basados en bootstrap pueden verse muy parecidos.
+2. Peso de archivos: Sobre carga de archivos que puede impactar en el rendimiento y tiempo de carga debido a los amplios componentes y utilidades.
 
 ### Pregunta 3: Tailwind CSS - El Enfoque "Utility-First"
 
